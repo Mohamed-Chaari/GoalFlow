@@ -1,6 +1,6 @@
 # ⚽ GoalFlow
 
-> A production-grade football analytics pipeline built with Apache Kafka, Apache Spark, Apache Airflow, and PostgreSQL — fully containerized with Docker.
+> A daily batch pipeline for football data, built with Apache Kafka, Apache Spark, Apache Airflow and PostgreSQL. It runs on one machine with Docker Compose.
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-7.4.0-black?logo=apachekafka)
@@ -32,7 +32,7 @@
 
 ## Overview
 
-GoalFlow is an end-to-end data engineering pipeline that ingests live football data from the [API-Football](https://www.api-football.com/) API, streams it through Apache Kafka, processes it with Apache Spark, stores results in PostgreSQL, and generates interactive HTML analytics reports — all orchestrated daily by Apache Airflow.
+GoalFlow is an end-to-end data engineering pipeline that collects football data from the [API-Football](https://www.api-football.com/) API, sends it to Apache Kafka, processes it as a batch with Apache Spark, stores the results in PostgreSQL and generates an interactive HTML report. Apache Airflow runs it once a day.
 
 The project covers the full data engineering lifecycle:
 
@@ -142,8 +142,8 @@ goalflow/
 ### Step 1 — Clone and configure
 
 ```bash
-git clone https://github.com/Mohamed-Chaari/goalflow.git
-cd goalflow
+git clone https://github.com/Mohamed-Chaari/GoalFlow.git
+cd GoalFlow/goalflow
 cp .env.example .env
 ```
 

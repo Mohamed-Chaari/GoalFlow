@@ -1,6 +1,6 @@
 # GoalFlow Analytics Pipeline
 
-A production-quality Data Engineering portfolio project demonstrating a real-time football analytics pipeline.
+A daily batch pipeline for football data. It runs on one machine with Docker Compose.
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-E23B36?logo=apache-kafka&logoColor=white)
